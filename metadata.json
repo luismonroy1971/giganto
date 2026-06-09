@@ -1,0 +1,6 @@
+{
+  "name": "Gigantografías Perú",
+  "description": "Plataforma web moderna y cotizador interactivo de servicios de gigantografías, banners, viniles, letreros luminosos y branding publicitario en Perú.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
